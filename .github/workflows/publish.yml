@@ -28,7 +28,7 @@ jobs:
           python-version: '3.12'
           
       - name: Install minimal dependencies
-        run: pip install numpy
+        run: pip install numpy scipy soundfile
 
       - name: Fetch and inject demo texts
         env:
