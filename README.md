@@ -45,13 +45,13 @@ pip install -e ".[dev]"
 
 ### Запуск через CLI
 
-```bash
+```
 koax \
   --workspace ./workspace \
   --audio-url "https://archive.org" \
   --ref-start 0.2 \
   --ref-end 8.5 \
-  --text-url "https://archive.org" \
+  --text-url "https://dn710306.ca.archive.org/0/items/ernst-junger-der-arbeiter_202602/Ernst%20J%C3%BCnger%20-%20Der%20Arbeiter_djvu.txt" \
   --lang de \
   --output "data/audio_demo/junger_arbeiter_demo.wav"
 ```
