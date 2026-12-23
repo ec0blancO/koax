@@ -4,6 +4,10 @@
 
 * **Документация и аудио-демо:** [ec0blanco.github.io/koax](https://ec0blanco.github.io/koax/)
 * **Исходный код:** [github.com/ec0blancO/koax](https://github.com/ec0blancO/koax)
+* **Сборка витрины:** 
+* `docs/build_demos.py` — скрипт автоматической предсборки: вытягивает тексты с Archive.org, выполняет DSP-очистку голосового эталона и подставляет данные в шаблоны сайта.
+* `docs/index.qmd`, `docs/architecture.qmd`, `docs/_quarto.yml` — исходники интерактивной документации Quarto с аудиоплеерами.
+* `.github/workflows/publish.yml` — CI/CD пайплайн GitHub Actions для рендера сайта и деплоя на GitHub Pages.
 
 ---
 
