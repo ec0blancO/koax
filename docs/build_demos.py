@@ -1,6 +1,10 @@
 import re
+import shutil
 import urllib.parse
 from pathlib import Path
+
+import soundfile as sf
+from koax.extractor import TimecodeSlice, VocalSliceExtractor
 from koax.fetcher import RemoteArchiveLoader
 
 root = Path(".")
@@ -42,7 +46,7 @@ grimm_paragraph = [p.strip() for p in froschkoenig_clean.split("\n\n") if p.stri
 audio_dir = Path("docs/audio")
 audio_dir.mkdir(parents=True, exist_ok=True)
 
-ref_url = "https://archive.org"
+ref_url = "https://dn710108.ca.archive.org/0/items/11.-rammstein-nebel-halleluja/07.%20Rammstein%20-%20Spieluhr.mp3"
 raw_wav = loader.prepare_audio_wav(ref_url, output_name="spieluhr_raw_10s.wav", max_duration_sec=10.0)
 shutil.copy2(raw_wav, audio_dir / "reference_raw.wav")
 
