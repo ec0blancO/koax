@@ -2,8 +2,8 @@
 
 **`koax`** — детерминированный Python-пайплайн и CLI-инструмент для воспроизводимого синтеза немецких аудиокниг (*zero-shot* клонирование голоса на базе **F5-TTS**) с автоматической верификацией качества (ОТК) через **Faster-Whisper**.
 
-* **Документация и аудио-демо:** [https://github.io](https://github.io "ec0blanco github io koax")
-* **Исходный код:** [https://github.com](https://github.com "github ec0blancO koax")
+* **Документация и аудио-демо:** [ec0blanco.github.io/koax](https://ec0blanco.github.io/koax/)
+* **Исходный код:** [github.com/ec0blancO/koax](https://github.com/ec0blancO/koax)
 
 ---
 
@@ -33,8 +33,7 @@
 
 ### Установка из исходников
 
-```bash
-git clone https://github.com
+```git git clone https://github.com/ec0blancO/koax
 cd koax
 pip install -e ".[dev]"
 ```
@@ -62,7 +61,7 @@ pytest -v
 
 ## Демонстрация работы
 
-На [сайте документации](https://github.io "ec0blanco github io koax") доступны аудио-примеры работы конвейера на немецкой философской и художественной прозе (чекпоинт `aihpi/F5-TTS-German`, `nfe_step=64`, `speed=1.12`, полосовой фильтр 110–7200 Гц):
+На [сайте документации](https://ec0blanco.github.io/koax/) доступны аудио-примеры работы конвейера на немецкой философской и художественной прозе доступны аудио-примеры работы конвейера на немецкой философской и художественной прозе (чекпоинт `aihpi/F5-TTS-German`, `nfe_step=64`, `speed=1.12`, полосовой фильтр 110–7200 Гц):
 
 1. **Ernst Jünger — *Der Arbeiter* (1932)** — фрагмент предисловия (56.2 с).
 2. **Brüder Grimm — *Der Froschkönig oder der eiserne Heinrich* (KHM 1)** — первый абзац сказки (64.3 с).
