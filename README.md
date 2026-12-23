@@ -33,7 +33,8 @@
 
 ### Установка из исходников
 
-```git git clone https://github.com/ec0blancO/koax
+```bash
+git clone https://github.com/ec0blancO/koax.git
 cd koax
 pip install -e ".[dev]"
 ```
