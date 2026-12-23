@@ -32,6 +32,36 @@ koax \
 ```
 
 ---
+### Источник голоса и DSP-подготовка эталона
+
+Для *zero-shot* клонирования голоса используется вокальный вступительный фрагмент из записи **Rammstein — «Spieluhr»** (Archive.org), который автоматически проходит подготовку в `VocalSliceExtractor` и адаптацию параметров при синтезе:
+
+<div style="border-left: 4px solid #6B21A8; padding: 14px 18px; background: #f8f9fa; color: #1a1a1a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 14px; line-height: 1.6; border-radius: 6px; margin: 16px 0 24px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.06);">
+  <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #555; text-transform: uppercase; margin-bottom: 10px;">
+    Подготовка голосового референса (Было -> Стало)
+  </div>
+  <ul style="margin: 0 0 14px 0; padding-left: 18px; color: #333;">
+    <li><strong>Нарезка вокального окна:</strong> из исходной дорожки вырезается интервал <code>0.2с – 8.5с</code> (8.3 с чистого вокала до вступления гитар и оркестра).</li>
+    <li><strong>Спектральная очистка:</strong> ресемплинг в моно <code>24 кГц</code>, фильтр высоких частот Баттерворта 4-го порядка (<code>cutoff = 130 Гц</code>) для подавления инфразвука и низкочастотного гула, валидация энергии RMS.</li>
+    <li><strong>Ускорение и коррекция тембра в TTS:</strong> при генерации речи задаётся коэффициент ускорения <code>speed = 1.12</code> (перевод из медленного песенного темпа в ритм дикторской прозы), <code>nfe_step = 64</code> и полосовой фильтр <code>110–7200 Гц</code> на выходе.</li>
+  </ul>
+
+  <div style="margin-bottom: 10px;">
+    <div style="font-size: 12px; font-weight: 600; color: #444; margin-bottom: 4px;">1. Исходный фрагмент с Archive.org (первые 10 с, до обрезки и фильтрации):</div>
+    <audio controls preload="auto" style="width: 100%; display: block;">
+      <source src="audio/reference_raw.wav" type="audio/wav">
+      Ваш браузер не поддерживает воспроизведение аудио.
+    </audio>
+  </div>
+
+  <div>
+    <div style="font-size: 12px; font-weight: 600; color: #444; margin-bottom: 4px;">2. Очищенный эталон после <code>VocalSliceExtractor</code> (8.3 с, 24 кГц, high-pass 130 Гц):</div>
+    <audio controls preload="auto" style="width: 100%; display: block;">
+      <source src="audio/reference_clean.wav" type="audio/wav">
+      Ваш браузер не поддерживает воспроизведение аудио.
+    </audio>
+  </div>
+</div>
 
 ## Примеры синтеза (Audio Demo)
 
