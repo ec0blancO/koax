@@ -21,7 +21,7 @@ jobs:
         run: |
           mkdir -p docs/audio
           cp data/audio_demo/*.wav docs/audio/
-          
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
