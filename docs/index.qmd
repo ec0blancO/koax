@@ -42,7 +42,7 @@ koax \
 > *«Das Werk über den Arbeiter erschien im Herbst 1932, zu einer Zeit, in der bereits an der Unhaltbarkeit des Alten und der Heraufkunft neuer Kräfte kein Zweifel mehr bestand...»*
 
 <audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
-  <source src="https://githubusercontent.com" type="audio/wav">
+  <source src="audio/junger_arbeiter_demo.wav" type="audio/wav">
   Ваш браузер не поддерживает воспроизведение аудио.
 </audio>
 
@@ -51,6 +51,6 @@ koax \
 > *«In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte...»*
 
 <audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
-  <source src="https://githubusercontent.com" type="audio/wav">
+  <source src="audio/grimm_froschkoenig_demo.wav" type="audio/wav">
   Ваш браузер не поддерживает воспроизведение аудио.
 </audio>
