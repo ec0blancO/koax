@@ -1,9 +1,7 @@
 project:
   type: website
   output-dir: _site
-  resources:
-    - "../data/audio_demo/*.wav"
-
+  
 website:
   title: "koax — Deterministic German Audiobook Synthesis Pipeline"
   navbar:
