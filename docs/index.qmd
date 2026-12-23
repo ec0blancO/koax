@@ -39,18 +39,30 @@ koax \
 
 ### 1. Ernst Jünger — *Der Arbeiter* (1932)
 
-> *«Das Werk über den Arbeiter erschien im Herbst 1932, zu einer Zeit, in der bereits an der Unhaltbarkeit des Alten und der Heraufkunft neuer Kräfte kein Zweifel mehr bestand...»*
-
-<audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
-  <source src="audio/junger_arbeiter_demo.wav" type="audio/wav">
-  Ваш браузер не поддерживает воспроизведение аудио.
-</audio>
+<div style="border-left: 4px solid #1E3A8A; padding: 14px 18px; background: #f8f9fa; color: #1a1a1a; font-family: Georgia, serif; font-size: 16px; line-height: 1.65; border-radius: 6px; margin: 16px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.06);">
+  <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #555; text-transform: uppercase; margin-bottom: 8px;">
+    Ernst Jünger — Der Arbeiter (1932) | Озвученный абзац (56.2с)
+  </div>
+  <p style="margin: 0 0 14px 0;">
+    {{JUNGER_TEXT}}
+  </p>
+  <audio controls preload="auto" style="width: 100%; display: block;">
+    <source src="audio/junger_arbeiter_demo.wav" type="audio/wav">
+    Ваш браузер не поддерживает воспроизведение аудио.
+  </audio>
+</div>
 
 ### 2. Brüder Grimm — *Der Froschkönig oder der eiserne Heinrich* (KHM 1)
 
-> *«In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte...»*
-
-<audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
-  <source src="audio/grimm_froschkoenig_demo.wav" type="audio/wav">
-  Ваш браузер не поддерживает воспроизведение аудио.
-</audio>
+<div style="border-left: 4px solid #2E7D32; padding: 14px 18px; background: #f8f9fa; color: #1a1a1a; font-family: Georgia, serif; font-size: 16px; line-height: 1.65; border-radius: 6px; margin: 20px 0; box-shadow: 0 1px 3px rgba(0,0,0,0.06);">
+  <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #555; text-transform: uppercase; margin-bottom: 8px;">
+    Brüder Grimm — Der Froschkönig (KHM 1) | Озвученный фрагмент (64.3с)
+  </div>
+  <p style="margin: 0 0 14px 0;">
+    {{GRIMM_TEXT}}
+  </p>
+  <audio controls preload="auto" style="width: 100%; display: block;">
+    <source src="audio/grimm_froschkoenig_demo.wav" type="audio/wav">
+    Ваш браузер не поддерживает воспроизведение аудио.
+  </audio>
+</div>
