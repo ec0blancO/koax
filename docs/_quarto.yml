@@ -1,0 +1,20 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "../data/audio_demo/*.wav"
+
+website:
+  title: "koax — Deterministic German Audiobook Synthesis Pipeline"
+  navbar:
+    left:
+      - href: index.qmd
+        text: "Обзор и Демо"
+      - href: architecture.qmd
+        text: "Архитектура и Безопасность"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true

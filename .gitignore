@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+cache/
+raw_audio/
+docs/_site/
+.quarto/
+.DS_Store

@@ -1,0 +1,56 @@
+---
+title: "koax: Синтез немецких аудиокниг с ASR-верификацией"
+subtitle: "Модульный Python-пайплайн на базе F5-TTS и Faster-Whisper"
+---
+
+## О проекте
+
+**`koax`** — Python-библиотека и CLI-инструмент для воспроизводимой генерации аудиокниг из немецких текстов художественной и философской прозы методом *zero-shot* клонирования голоса с автоматическим контролем качества (ОТК) по метрике **WER**.
+
+### Ключевые возможности
+
+* **Композиционный конвейер (`|`):** узлы обработки объединяются в декларативную цепочку через перегруженный побитовый оператор `|`.
+* **Сетевой загрузчик (`RemoteArchiveLoader`):** принимает только прямые HTTPS-ссылки из белого списка открытых архивов (`archive.org`, `gutenberg.org`, `zeno.org`, `wikimedia.org`), блокирует локальные пути и отсекает HTML-заглушки.
+* **Встроенный ОТК (`@quality_gate`):** каждый синтезированный батч проходит обратную транскрибацию через `Faster-Whisper` (`de`) с автоматическим перезапуском при превышении порога WER или обнаружении заиканий.
+* **Безопасность по умолчанию:** строгое разрешение путей (`resolve_safe_path`), белый список репозиториев Hugging Face и загрузка весов исключительно в формате `.safetensors`.
+
+---
+
+## Быстрый старт (CLI)
+
+После установки пакета (`pip install koax-0.1.0-py3-none-any.whl`) конвейер запускается одной командой по прямым HTTPS-ссылкам:
+
+```bash
+koax \
+  --workspace /content/koax \
+  --audio-url "https://archive.org" \
+  --ref-start 0.2 \
+  --ref-end 8.5 \
+  --text-url "https://archive.org" \
+  --lang de \
+  --output "data/audio_demo/junger_arbeiter_demo.wav"
+```
+
+---
+
+## Примеры синтеза (Audio Demo)
+
+Ниже представлены сэмплы, сгенерированные пайплайном **`koax`** на GPU (через чекпоинт `aihpi/F5-TTS-German`, `nfe_step=64`, `speed=1.12`, полосовой фильтр 110–7200 Гц) с верификацией `Faster-Whisper`:
+
+### 1. Ernst Jünger — *Der Arbeiter* (1932)
+
+> *«Das Werk über den Arbeiter erschien im Herbst 1932, zu einer Zeit, in der bereits an der Unhaltbarkeit des Alten und der Heraufkunft neuer Kräfte kein Zweifel mehr bestand...»*
+
+<audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
+  <source src="../data/audio_demo/junger_arbeiter_demo.wav" type="audio/wav">
+  Ваш браузер не поддерживает воспроизведение аудио.
+</audio>
+
+### 2. Brüder Grimm — *Der Froschkönig oder der eiserne Heinrich* (KHM 1)
+
+> *«In den alten Zeiten, wo das Wünschen noch geholfen hat, lebte ein König, dessen Töchter waren alle schön, aber die jüngste war so schön, daß die Sonne selber, die doch so vieles gesehen hat, sich verwunderte...»*
+
+<audio controls preload="metadata" style="width: 100%; margin: 8px 0 20px 0;">
+  <source src="../data/audio_demo/grimm_froschkoenig_demo.wav" type="audio/wav">
+  Ваш браузер не поддерживает воспроизведение аудио.
+</audio>
