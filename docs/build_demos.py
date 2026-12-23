@@ -38,7 +38,23 @@ froschkoenig_clean = re.sub(r"(\w+)-\s*\n\s*(\w+)", r"\1\2", froschkoenig_clean)
 froschkoenig_clean = re.sub(r"\n{3,}", "\n\n", froschkoenig_clean).strip()
 grimm_paragraph = [p.strip() for p in froschkoenig_clean.split("\n\n") if p.strip()][0]
 
-# 3. Подставляем в шаблон index.qmd
+# 3. Исходный и очищенный голосовой референс
+audio_dir = Path("docs/audio")
+audio_dir.mkdir(parents=True, exist_ok=True)
+
+ref_url = "https://archive.org"
+raw_wav = loader.prepare_audio_wav(ref_url, output_name="spieluhr_raw_10s.wav", max_duration_sec=10.0)
+shutil.copy2(raw_wav, audio_dir / "reference_raw.wav")
+
+extractor = VocalSliceExtractor(
+    slices=[TimecodeSlice(start_sec=0.2, end_sec=8.5, transcript="")],
+    workspace_dir=root,
+    cutoff_hz=130.0,
+)
+clean_ref = extractor.process(raw_wav)[0]
+sf.write(str(audio_dir / "reference_clean.wav"), clean_ref.samples, clean_ref.sample_rate)
+
+# 4. Подставляем тексты в шаблон index.qmd
 qmd_path = Path("docs/index.qmd")
 content = qmd_path.read_text(encoding="utf-8")
 content = content.replace("{{JUNGER_TEXT}}", junger_paragraph)
