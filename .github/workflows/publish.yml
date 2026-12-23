@@ -16,6 +16,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        
+      - name: Copy audio demos into docs
+        run: |
+          mkdir -p docs/audio
+          cp data/audio_demo/*.wav docs/audio/
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
