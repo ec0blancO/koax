@@ -48,7 +48,7 @@ pip install -e ".[dev]"
 ```
 koax \
   --workspace ./workspace \
-  --audio-url "[https://archive.org](https://dn710108.ca.archive.org/0/items/11.-rammstein-nebel-halleluja/07.%20Rammstein%20-%20Spieluhr.mp3)" \
+  --audio-url "https://dn710108.ca.archive.org/0/items/11.-rammstein-nebel-halleluja/07.%20Rammstein%20-%20Spieluhr.mp3" \
   --ref-start 0.2 \
   --ref-end 8.5 \
   --text-url "https://dn710306.ca.archive.org/0/items/ernst-junger-der-arbeiter_202602/Ernst%20J%C3%BCnger%20-%20Der%20Arbeiter_djvu.txt" \
