@@ -7,7 +7,7 @@ name = "koax"
 version = "0.1.0"
 description = "Security-first deterministic German audiobook synthesis and QA pipeline"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "numpy>=1.26.0",
     "scipy>=1.13.0",
