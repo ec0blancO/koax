@@ -21,6 +21,16 @@ jobs:
         run: |
           mkdir -p docs/audio
           cp data/audio_demo/*.wav docs/audio/
+          
+       - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch and inject demo texts
+        env:
+          PYTHONPATH: src
+        run: python docs/build_demos.py
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
